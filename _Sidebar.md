@@ -13,7 +13,7 @@
     * [前台](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [后台](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [收货地址](http://onevcat.github.io/Kingfisher/)
-* [购物车](http://onevcat.github.io/Kingfisher/)
+* [购物车](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerCartAPI.md)
 
 ## Migration Guide
 
