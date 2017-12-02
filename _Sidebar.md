@@ -1,32 +1,13 @@
 ## Server API
-
-* [用户](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [前台](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [后台](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [商品](http://onevcat.github.io/Kingfisher/)
-    * [前台](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [后台](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [分类](http://onevcat.github.io/Kingfisher/)
-    * [前台](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [后台](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [订单](http://onevcat.github.io/Kingfisher/)
-    * [前台](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [后台](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [收货地址](http://onevcat.github.io/Kingfisher/)
+* **用户**
+    * [前台](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerUserFontAPI.md)
+    * [后台](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerCategoryEndAPI.md)
+* **商品**
+    * [前台](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerProductFontAPI.md)
+    * [后台](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerProductEndAPI.md)
+* **分类**
+    * [前台](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerProductFontAPI.md)
+    * [后台](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerCategoryEndAPI.md)
+* [订单](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerOrderAPI.md)
+* [收货地址](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerShippingAPI.md)
 * [购物车](https://github.com/pcdack/oscsMall/blob/master/wiki/ServerCartAPI.md)
-
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Communication
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
